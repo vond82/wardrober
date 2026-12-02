@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: Wardrober
+## Author: Vond
+## Notes: Equipment set banking and updating
+## Version: 1.4.1
+## SavedVariablesPerCharacter: WardroberSettings
+## OptionalDeps: Syndicator
+Core.lua
+Syndicator.lua
+Transfer.lua
+Swap.lua
+Inspector.lua
+EquipmentSets.lua
+UI.lua
+Minimap.lua
+Events.lua
